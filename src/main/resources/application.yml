@@ -1,0 +1,15 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: CONFIG-SERVICE
+
+  cloud:
+    config:
+      server:
+        git:
+          # 1. 설정 Git 저장소 주소
+          uri: https://github.com/vananaHope/ecommerce-config-repo.git
+          # (Private 저장소일 경우 username, password 등 추가)
+          default-label: main # 기본 브랜치
